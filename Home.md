@@ -25,10 +25,10 @@
   'git push -u <remote> <remote-branch>` (think tracking will let you eliminate the -u)
 
 * Rename a branch on the remote
-  You just have to create a new local branch, with the desired name, push it to the remote, then delete the old branch.  
+  You just have to create a new local branch, with the desired name, push it to the remote, then delete the old branch.   
   'git branch <new-branch-name> <remote>/<old-branch-name>`  
   `git push origin --set-upstream <new-branch-name>`  
   'git push origin :<old-branch-name>`  
-  Then to see the old branch name, each client of the repo...
+  Then to see the old branch name, each client of the repo...  
   'git fetch origin`  
   'git remote prune origin`
